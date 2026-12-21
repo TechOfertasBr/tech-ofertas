@@ -1,4 +1,4 @@
-<!doctype html>
+   <!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,8 +21,8 @@
 // MODELO: substitua os produtos de demonstração pelos seus produtos e links de afiliado.
 const products=[
  {name:'Mouse Gamer com Fio RGB Estilo Cyberpunk',cat:'Setup gamer',desc:'Mouse gamer com fio, iluminação RGB, até 16000 DPI e 7 botões.',price:'R$ 48,99',old:'',image:'assets/mouse-gamer-cyberpunk.webp',url:'https://s.shopee.com.br/3B9vpC2mHK'},
- {name:'PC Gamer Completo Intel Core i5 com RX 550',cat:'PC Gamer',desc:'Computador completo com Intel Core i5, placa de vídeo RX 550 4GB DDR5, 10GB de RAM, SSD de 480GB e monitor de 19 polegadas.',price:'R$ 1.932,00',old:'',image:'assets/pc-gamer-rgb.webp',url:'https://s.shopee.com.br/7pvlWGemU7'},
- {name:'Cadeira Gamer Ergonômica DG-02 Roxa',cat:'Cadeiras gamer',desc:'Cadeira gamer giratória e reclinável, com ajuste de altura e apoio para os pés. Confira as opções e o preço no anúncio da Shopee.',price:'R$ 449,95 a R$ 899,90',old:'',image:'assets/cadeira-gamer-roxa.webp',url:'https://s.shopee.com.br/8VBSKm1b2z'}
+ {name:'PC Gamer Completo Intel Core i5 com RX 550',cat:'PC Gamer',desc:'Computador completo com Intel Core i5, placa de vídeo RX 550 4GB DDR5, 10GB de RAM, SSD de 480GB e monitor de 19 polegadas.',price:'R$ 1.932,00',old:'',image:'assets/br-11134207-7r98o-mdhe2ishcb810e.webp',url:'https://s.shopee.com.br/7pvlWGemU7'},
+ {name:'Cadeira Gamer Ergonômica DG-02 Roxa',cat:'Cadeiras gamer',desc:'Cadeira gamer giratória e reclinável, com ajuste de altura e apoio para os pés. Confira as opções e o preço no anúncio da Shopee.',price:'R$ 449,95 a R$ 899,90',old:'',image:'assets/br-11134207-820mh-mszp0gjxz8qu2a.webp',url:'https://s.shopee.com.br/8VBSKm1b2z'}
 ];
 let active='Todos';const grid=document.getElementById('grid'),search=document.getElementById('search'),empty=document.getElementById('empty');
 function render(){const q=search.value.toLowerCase();const list=products.filter(p=>(active==='Todos'||p.cat===active)&&(p.name+' '+p.desc+' '+p.cat).toLowerCase().includes(q));grid.innerHTML=list.map(p=>`<article class="card"><div class="photo">${p.image?`<img src="${p.image}" alt="${p.name}" loading="lazy">`:p.emoji}</div><div class="info"><span class="tag">${p.cat}</span><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${p.price}${p.old?` <span class="old">${p.old}</span>`:''}</div><a class="btn buy" href="${p.url}" ${p.url==='#'?'onclick="event.preventDefault();alert(\'Adicione seu link de afiliado neste produto antes de publicar.\')"':'target="_blank" rel="sponsored nofollow noopener"'}>COMPRAR AGORA ↗</a></div></article>`).join('');empty.style.display=list.length?'none':'block';}
