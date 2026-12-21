@@ -20,14 +20,9 @@
 <script>
 // MODELO: substitua os produtos de demonstração pelos seus produtos e links de afiliado.
 const products=[
- {name:'Fone Bluetooth',cat:'Áudio',desc:'Liberdade sem fios para músicas, chamadas e rotina.',price:'Confira na loja',old:'',emoji:'🎧',url:'#'},
- {name:'Teclado gamer RGB',cat:'Setup gamer',desc:'Dê um upgrade no seu espaço de jogos e trabalho.',price:'Confira na loja',old:'',emoji:'⌨️',url:'#'},
- {name:'Smartwatch',cat:'Wearables',desc:'Acompanhe sua rotina com praticidade no pulso.',price:'Confira na loja',old:'',emoji:'⌚',url:'#'},
- {name:'Mouse sem fio',cat:'Setup gamer',desc:'Mais liberdade e organização para sua mesa.',price:'Confira na loja',old:'',emoji:'🖱️',url:'#'},
- {name:'Carregador rápido',cat:'Acessórios',desc:'Um acessório prático para o dia a dia.',price:'Confira na loja',old:'',emoji:'🔌',url:'#'},
- {name:'Caixa de som Bluetooth',cat:'Áudio',desc:'Leve suas músicas para qualquer lugar.',price:'Confira na loja',old:'',emoji:'🔊',url:'#'}
+ {name:'Mouse Gamer com Fio RGB Estilo Cyberpunk',cat:'Setup gamer',desc:'Mouse gamer com fio, iluminação RGB, até 16000 DPI e 7 botões.',price:'R$ 48,99',old:'',image:'assets/mouse-gamer-cyberpunk.webp',url:'https://s.shopee.com.br/3B9vpC2mHK'}
 ];
 let active='Todos';const grid=document.getElementById('grid'),search=document.getElementById('search'),empty=document.getElementById('empty');
-function render(){const q=search.value.toLowerCase();const list=products.filter(p=>(active==='Todos'||p.cat===active)&&(p.name+' '+p.desc+' '+p.cat).toLowerCase().includes(q));grid.innerHTML=list.map(p=>`<article class="card"><div class="photo" aria-hidden="true">${p.emoji}</div><div class="info"><span class="tag">${p.cat}</span><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${p.price}${p.old?` <span class="old">${p.old}</span>`:''}</div><a class="btn buy" href="${p.url}" ${p.url==='#'?'onclick="event.preventDefault();alert(\'Adicione seu link de afiliado neste produto antes de publicar.\')"':'target="_blank" rel="sponsored nofollow noopener"'}>COMPRAR AGORA ↗</a></div></article>`).join('');empty.style.display=list.length?'none':'block';}
+function render(){const q=search.value.toLowerCase();const list=products.filter(p=>(active==='Todos'||p.cat===active)&&(p.name+' '+p.desc+' '+p.cat).toLowerCase().includes(q));grid.innerHTML=list.map(p=>`<article class="card"><div class="photo">${p.image?`<img src="${p.image}" alt="${p.name}" loading="lazy">`:p.emoji}</div><div class="info"><span class="tag">${p.cat}</span><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${p.price}${p.old?` <span class="old">${p.old}</span>`:''}</div><a class="btn buy" href="${p.url}" ${p.url==='#'?'onclick="event.preventDefault();alert(\'Adicione seu link de afiliado neste produto antes de publicar.\')"':'target="_blank" rel="sponsored nofollow noopener"'}>COMPRAR AGORA ↗</a></div></article>`).join('');empty.style.display=list.length?'none':'block';}
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.chip.active').classList.remove('active');b.classList.add('active');active=b.dataset.cat;render()}));search.addEventListener('input',render);document.getElementById('year').textContent=new Date().getFullYear();render();
 </script></body></html>
