@@ -1,0 +1,14 @@
+// Adicione este objeto dentro do array `products` no index.html:
+{
+  name: 'PlayStation 4 Slim Seminovo 1TB + 2 Controles + GTA V',
+  cat: 'Consoles',
+  desc: 'PlayStation 4 Slim seminovo com armazenamento de 1TB, dois controles originais e GTA V incluso. Confira as condições do anúncio.',
+  price: 'R$ 1.838,16',
+  old: '',
+  image: 'assets/playstation-4-slim-1tb.webp',
+  emoji: '🎮',
+  url: 'https://s.shopee.com.br/6L6zD88rHk'
+}
+
+// Se ainda não existir, adicione também um filtro:
+<button class="chip" data-cat="Consoles">Consoles</button>

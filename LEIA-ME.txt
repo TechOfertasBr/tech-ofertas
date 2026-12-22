@@ -1,0 +1,17 @@
+TECH OFERTAS — ARQUIVOS DO ANÚNCIO PS4
+
+Conteúdo:
+- assets/playstation-4-slim-1tb.webp: imagem enviada do anúncio.
+- produto-ps4.txt: cadastro do produto e filtro de categoria.
+
+Para instalar:
+1. Envie a imagem para a pasta assets do repositório GitHub.
+2. Adicione o objeto de produto ao array `products` do index.html.
+3. Adicione o botão de filtro Consoles junto aos demais filtros, se ainda não existir.
+4. Faça commit das alterações.
+
+Produto: PlayStation 4 Slim seminovo 1TB + 2 controles + GTA V
+Preço informado: R$ 1.838,16
+Link Shopee: https://s.shopee.com.br/6L6zD88rHk
+
+Este pacote não contém o index.html completo.
