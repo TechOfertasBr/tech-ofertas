@@ -1,17 +1,21 @@
-TECH OFERTAS — ARQUIVOS DO ANÚNCIO PS4
+TECH OFERTAS — SITE ATUALIZADO
 
-Conteúdo:
-- assets/playstation-4-slim-1tb.webp: imagem enviada do anúncio.
-- produto-ps4.txt: cadastro do produto e filtro de categoria.
+Este pacote contém:
+- index.html completo atualizado com quatro produtos e filtros de categorias;
+- assets/playstation-4-slim-1tb.webp (imagem do PS4 enviada nesta conversa).
 
-Para instalar:
-1. Envie a imagem para a pasta assets do repositório GitHub.
-2. Adicione o objeto de produto ao array `products` do index.html.
-3. Adicione o botão de filtro Consoles junto aos demais filtros, se ainda não existir.
-4. Faça commit das alterações.
+ATENÇÃO:
+O index.html usa também estas imagens que já devem existir na pasta assets do seu GitHub:
+- mouse-gamer-cyberpunk.webp
+- br-11134207-7r98o-mdhe2ishcb810e.webp
+- br-11134207-820mh-mszp0gjxz8qu2a.webp
 
-Produto: PlayStation 4 Slim seminovo 1TB + 2 controles + GTA V
-Preço informado: R$ 1.838,16
-Link Shopee: https://s.shopee.com.br/6L6zD88rHk
+COMO PUBLICAR:
+1. Extraia este ZIP no computador.
+2. No GitHub, abra o repositório TechOfertasBr/tech-ofertas.
+3. Substitua o index.html da raiz pelo index.html deste pacote.
+4. Envie a imagem playstation-4-slim-1tb.webp para a pasta assets do repositório.
+5. Faça Commit changes.
+6. Aguarde alguns minutos e atualize o site com Ctrl+F5.
 
-Este pacote não contém o index.html completo.
+Não apague os outros arquivos da pasta assets.
