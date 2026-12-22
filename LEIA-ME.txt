@@ -1,21 +1,23 @@
-TECH OFERTAS — SITE ATUALIZADO
+TECH OFERTAS — PACOTE COM 8 NOVOS PRODUTOS
 
-Este pacote contém:
-- index.html completo atualizado com quatro produtos e filtros de categorias;
-- assets/playstation-4-slim-1tb.webp (imagem do PS4 enviada nesta conversa).
+O ZIP contém:
+- index.html completo com os 8 novos produtos e os 4 produtos anteriores (12 no total);
+- 9 imagens: as 8 fotos novas e a foto do PS4.
 
-ATENÇÃO:
-O index.html usa também estas imagens que já devem existir na pasta assets do seu GitHub:
-- mouse-gamer-cyberpunk.webp
-- br-11134207-7r98o-mdhe2ishcb810e.webp
-- br-11134207-820mh-mszp0gjxz8qu2a.webp
+IMPORTANTE SOBRE AS IMAGENS ANTIGAS:
+O index.html mantém os caminhos dos arquivos antigos que já estavam no seu GitHub:
+- assets/mouse-gamer-cyberpunk.webp
+- assets/br-11134207-7r98o-mdhe2ishcb810e.webp
+- assets/br-11134207-820mh-mszp0gjxz8qu2a.webp
 
-COMO PUBLICAR:
-1. Extraia este ZIP no computador.
-2. No GitHub, abra o repositório TechOfertasBr/tech-ofertas.
-3. Substitua o index.html da raiz pelo index.html deste pacote.
-4. Envie a imagem playstation-4-slim-1tb.webp para a pasta assets do repositório.
-5. Faça Commit changes.
-6. Aguarde alguns minutos e atualize o site com Ctrl+F5.
+Não apague esses arquivos que já estão no repositório.
 
-Não apague os outros arquivos da pasta assets.
+COMO ATUALIZAR:
+1. Extraia o ZIP no computador.
+2. No GitHub, abra TechOfertasBr/tech-ofertas.
+3. Substitua o index.html da raiz pelo novo index.html.
+4. Envie todos os arquivos de dentro da pasta assets para a pasta assets do GitHub.
+5. Faça Commit changes e aguarde alguns minutos.
+6. Atualize o site com Ctrl+F5.
+
+Se o GitHub perguntar se deseja substituir arquivos com o mesmo nome, só confirme para os arquivos novos deste pacote; não exclua os outros arquivos da pasta assets.
